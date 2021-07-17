@@ -1,4 +1,4 @@
-# Welcome to the PrisonNet wiki page
+# Welcome to the PrisonNet page
 
 ***
 
